@@ -1,0 +1,174 @@
+# Pages CMS configuration for Neveen Francis Portfolio.
+# This file sets up the editing forms at app.pagescms.org.
+# You don't need to edit it to update the website.
+
+media:
+  input: images
+  output: /images
+  categories: [image]
+  rename: safe
+
+content:
+  - name: site
+    label: Portfolio
+    type: file
+    path: site.json
+    fields:
+      - name: name
+        label: Your name
+        type: string
+        required: true
+      - name: location
+        label: Location
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: phone
+        label: Phone
+        type: string
+        description: Shown exactly as typed, e.g. (480) 510-8035. Leave empty to hide it.
+
+      - name: hero
+        label: Homepage cover
+        type: object
+        fields:
+          - name: image
+            label: Cover photograph
+            type: image
+            required: true
+          - name: alt
+            label: Photo description (for screen readers and search engines)
+            type: string
+          - name: background
+            label: Colour around the photo
+            type: string
+            description: A hex colour such as #163449. Fills the space when the whole photo is shown.
+          - name: focal
+            label: Focus point
+            type: string
+            description: 'The part of the photo kept in view when edges are trimmed. 50% 35% means centre, slightly above middle.'
+          - name: name_position
+            label: Name position
+            type: select
+            options:
+              values: [center, bottom]
+
+      - name: captions
+        label: Project titles on gallery pages
+        type: select
+        description: 'Choose hover to show titles when the cursor is over a photo (phones always show them), or always to keep titles visible.'
+        options:
+          values: [hover, always]
+
+      - name: categories
+        label: Sections
+        description: Each section is a tab in the menu. Drag to reorder. The menu follows this order.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Section name
+            type: string
+            required: true
+          - name: unit_singular
+            label: Word for one item
+            type: string
+            description: e.g. project or look
+          - name: unit_plural
+            label: Word for several items
+            type: string
+            description: e.g. projects or looks
+          - name: projects
+            label: Projects
+            description: Drag to reorder. The first photo of each project is its cover on the section page.
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{talent}, {title}"
+            fields:
+              - name: talent
+                label: Talent
+                type: string
+                required: true
+              - name: title
+                label: Publication, brand or event
+                type: string
+                required: true
+              - name: tag
+                label: Role line (optional)
+                type: string
+                description: Small line under the title, e.g. Red Carpet · Styling Intern
+              - name: images
+                label: Photos
+                description: The first photo is the cover. Drag to reorder.
+                type: object
+                list:
+                  min: 1
+                  collapsible:
+                    collapsed: true
+                    summary: "Photo {index}"
+                fields:
+                  - name: image
+                    label: Photo
+                    type: image
+                    required: true
+                  - name: alt
+                    label: Photo description
+                    type: string
+              - name: overview
+                label: The Project
+                type: text
+                description: Context for the shoot or event. Leave a blank line between paragraphs.
+              - name: role
+                label: My Role
+                type: text
+              - name: contributions
+                label: Contributions
+                description: One responsibility per item.
+                type: string
+                list: true
+              - name: credits
+                label: Credits
+                type: object
+                list:
+                  collapsible:
+                    collapsed: false
+                    summary: "{label}: {value}"
+                fields:
+                  - name: label
+                    label: Credit
+                    type: string
+                    description: e.g. Stylist, Photographer, Creative Director
+                  - name: value
+                    label: Name
+                    type: string
+              - name: credits_note
+                label: Credits note (optional)
+                type: string
+                description: A short italic line under the credits. Clear it once credits are complete.
+
+      - name: biography
+        label: Biography
+        type: object
+        fields:
+          - name: label
+            label: Menu name
+            type: string
+          - name: subtitle
+            label: Line under your name
+            type: string
+          - name: portrait
+            label: Portrait
+            type: image
+          - name: portrait_alt
+            label: Portrait description
+            type: string
+          - name: text
+            label: Biography
+            type: text
+            description: Leave a blank line between paragraphs.
