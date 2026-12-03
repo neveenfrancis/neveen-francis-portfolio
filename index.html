@@ -698,8 +698,9 @@ function normalize(d) {
   };
 }
 
-fetch("content/site.json", { cache: "no-cache" })
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+const getJSON = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+getJSON("site.json")
+  .catch(() => getJSON("content/site.json"))
   .then(d => start(normalize(d)))
   .catch(err => {
     document.documentElement.classList.remove("is-hero");

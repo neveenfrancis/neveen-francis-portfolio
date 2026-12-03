@@ -5,7 +5,7 @@
   "phone": "(480) 510-8035",
   "captions": "hover",
   "hero": {
-    "image": "images/inde-navarrette-cosmopolitan-03.png",
+    "image": "inde-navarrette-cosmopolitan-03.png",
     "alt": "Inde Navarrette lying on a deep blue carpet, hair spread out, in a white corset top and striped skirt",
     "background": "#163449",
     "focal": "50% 35%",
@@ -23,19 +23,19 @@
           "tag": "",
           "images": [
             {
-              "image": "images/madelyn-cline-s-magazine-01.png",
+              "image": "madelyn-cline-s-magazine-01.png",
               "alt": "Madelyn Cline on the cover of S Magazine, The Traditions Issue, in a leopard coat"
             },
             {
-              "image": "images/madelyn-cline-s-magazine-02.png",
+              "image": "madelyn-cline-s-magazine-02.png",
               "alt": "Madelyn Cline seated in a sling chair wearing an oversized black shirt and skirt"
             },
             {
-              "image": "images/madelyn-cline-s-magazine-03.png",
+              "image": "madelyn-cline-s-magazine-03.png",
               "alt": "Madelyn Cline in a red tweed coat over a lace-trimmed slip, seated in a pink chair"
             },
             {
-              "image": "images/madelyn-cline-s-magazine-04.png",
+              "image": "madelyn-cline-s-magazine-04.png",
               "alt": "Close portrait of Madelyn Cline in a red coat with diamond earrings and ring"
             }
           ],
@@ -60,19 +60,19 @@
           "tag": "",
           "images": [
             {
-              "image": "images/inde-navarrette-cosmopolitan-01.png",
+              "image": "inde-navarrette-cosmopolitan-01.png",
               "alt": "Inde Navarrette on the cover of Cosmopolitan in a black knit dress"
             },
             {
-              "image": "images/inde-navarrette-cosmopolitan-02.png",
+              "image": "inde-navarrette-cosmopolitan-02.png",
               "alt": "Inde Navarrette seated cross-legged in a white lace blouse, hair flying, against pale blue"
             },
             {
-              "image": "images/inde-navarrette-cosmopolitan-03.png",
+              "image": "inde-navarrette-cosmopolitan-03.png",
               "alt": "Inde Navarrette lying on a deep blue carpet in a white corset top and striped skirt"
             },
             {
-              "image": "images/inde-navarrette-cosmopolitan-04.png",
+              "image": "inde-navarrette-cosmopolitan-04.png",
               "alt": "Inde Navarrette leaning out of a window between sheer curtains in a white shirt"
             }
           ],
@@ -104,19 +104,19 @@
           "tag": "",
           "images": [
             {
-              "image": "images/madelyn-cline-dossier-01.webp",
+              "image": "madelyn-cline-dossier-01.webp",
               "alt": "Dossier campaign: Madelyn Cline holding Vanilla Dreamer in a cream ruffled blouse and satin headband"
             },
             {
-              "image": "images/madelyn-cline-dossier-02.jpg",
+              "image": "madelyn-cline-dossier-02.jpg",
               "alt": "Madelyn Cline in a red sheer blouse with flowing scarf, holding Vanilla Flirt"
             },
             {
-              "image": "images/madelyn-cline-dossier-03.jpg",
+              "image": "madelyn-cline-dossier-03.jpg",
               "alt": "Madelyn Cline in glasses, red lip and burgundy blazer, holding Vanilla Tease"
             },
             {
-              "image": "images/madelyn-cline-dossier-04.png",
+              "image": "madelyn-cline-dossier-04.png",
               "alt": "Madelyn Cline in a red and black leather jacket behind four Dossier vanilla fragrances"
             }
           ],
@@ -148,7 +148,7 @@
           "tag": "Red Carpet · Styling Intern",
           "images": [
             {
-              "image": "images/pedro-pascal-behemoth-screening-01.png",
+              "image": "pedro-pascal-behemoth-screening-01.png",
               "alt": "Pedro Pascal in a green velvet suit and black glasses at the Behemoth screening"
             }
           ],
@@ -173,7 +173,7 @@
           "tag": "Red Carpet · Styling Intern",
           "images": [
             {
-              "image": "images/madelyn-cline-lacma-art-film-gala.png",
+              "image": "madelyn-cline-lacma-art-film-gala.png",
               "alt": "Madelyn Cline in a strapless black column gown and diamond necklace at the LACMA Art + Film Gala"
             }
           ],
@@ -198,7 +198,7 @@
           "tag": "Red Carpet · Styling Intern",
           "images": [
             {
-              "image": "images/pedro-pascal-behemoth-screening-02.png",
+              "image": "pedro-pascal-behemoth-screening-02.png",
               "alt": "Pedro Pascal in a patterned knit sweater and black trousers at the Behemoth screening"
             }
           ],
@@ -223,7 +223,7 @@
           "tag": "Red Carpet · Styling Intern",
           "images": [
             {
-              "image": "images/madelyn-cline-airbnb-gala.webp",
+              "image": "madelyn-cline-airbnb-gala.webp",
               "alt": "Madelyn Cline in a black slip gown with silver floral embellishment at the Airbnb.org gala"
             }
           ],
@@ -248,7 +248,7 @@
           "tag": "Red Carpet · Styling Intern",
           "images": [
             {
-              "image": "images/jeremy-allen-white-social-reckoning-nyc.webp",
+              "image": "jeremy-allen-white-social-reckoning-nyc.webp",
               "alt": "Jeremy Allen White in a navy pinstripe suit and snakeskin-print tie"
             }
           ],
@@ -273,7 +273,7 @@
           "tag": "Red Carpet · Styling Intern",
           "images": [
             {
-              "image": "images/jeremy-allen-white-social-reckoning-uk.jpg",
+              "image": "jeremy-allen-white-social-reckoning-uk.jpg",
               "alt": "Jeremy Allen White in a stone-coloured jacket, black knit tie and brown corduroy trousers"
             }
           ],
@@ -298,7 +298,7 @@
           "tag": "Styling Intern",
           "images": [
             {
-              "image": "images/madelyn-cline-today-show.png",
+              "image": "madelyn-cline-today-show.png",
               "alt": "Madelyn Cline in a burgundy polka-dot mesh dress outside The Today Show"
             }
           ],
@@ -323,7 +323,7 @@
           "tag": "Red Carpet & Press · Styling Intern",
           "images": [
             {
-              "image": "images/madelyn-cline-outer-banks-farewell.webp",
+              "image": "madelyn-cline-outer-banks-farewell.webp",
               "alt": "Madelyn Cline in a draped butter-yellow top and sheer green skirt at the Outer Banks farewell event"
             }
           ],
@@ -348,7 +348,7 @@
           "tag": "Styling Intern",
           "images": [
             {
-              "image": "images/madelyn-cline-outer-banks-podcast.png",
+              "image": "madelyn-cline-outer-banks-podcast.png",
               "alt": "Madelyn Cline in an ivory slip dress, seated outdoors for the Outer Banks podcast"
             }
           ],
@@ -373,7 +373,7 @@
           "tag": "Styling Intern",
           "images": [
             {
-              "image": "images/madelyn-cline-sanpellegrino.png",
+              "image": "madelyn-cline-sanpellegrino.png",
               "alt": "Madelyn Cline in a black and white floral halter mini dress at the San Pellegrino event"
             }
           ],
@@ -398,7 +398,7 @@
   "biography": {
     "label": "Biography",
     "subtitle": "Fashion Styling · Los Angeles",
-    "portrait": "images/neveen-francis-portrait.jpg",
+    "portrait": "neveen-francis-portrait.jpg",
     "portrait_alt": "Portrait of Neveen Francis",
     "text": "Neveen Francis is a Los Angeles-based fashion styling professional originally from Scottsdale, Arizona. She graduated from the University of Arizona with a bachelor’s degree in Fashion Industry Science and Technology and a minor in Marketing.\n\nSince graduating, Neveen has gained hands-on experience in celebrity styling through her work with Jamie Mizrahi and her styling team. Her experience includes assisting with editorial and advertising productions, celebrity fittings, designer pulls, wardrobe preparation, and on-set styling for press and campaign shoots. Through these experiences, she has developed a strong understanding of the styling process, from sourcing and garment coordination to preparing looks for clients and productions.\n\nShe is continuing to grow her career in celebrity styling, with a focus on developing her creative perspective and approach to styling."
   }
