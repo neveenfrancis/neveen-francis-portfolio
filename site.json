@@ -1,0 +1,405 @@
+{
+  "name": "Neveen Francis",
+  "location": "Los Angeles",
+  "email": "nfrancis025@gmail.com",
+  "phone": "(480) 510-8035",
+  "captions": "hover",
+  "hero": {
+    "image": "images/inde-navarrette-cosmopolitan-03.png",
+    "alt": "Inde Navarrette lying on a deep blue carpet, hair spread out, in a white corset top and striped skirt",
+    "background": "#163449",
+    "focal": "50% 35%",
+    "name_position": "center"
+  },
+  "categories": [
+    {
+      "label": "Editorial",
+      "unit_singular": "project",
+      "unit_plural": "projects",
+      "projects": [
+        {
+          "talent": "Madelyn Cline",
+          "title": "S Magazine",
+          "tag": "",
+          "images": [
+            {
+              "image": "images/madelyn-cline-s-magazine-01.png",
+              "alt": "Madelyn Cline on the cover of S Magazine, The Traditions Issue, in a leopard coat"
+            },
+            {
+              "image": "images/madelyn-cline-s-magazine-02.png",
+              "alt": "Madelyn Cline seated in a sling chair wearing an oversized black shirt and skirt"
+            },
+            {
+              "image": "images/madelyn-cline-s-magazine-03.png",
+              "alt": "Madelyn Cline in a red tweed coat over a lace-trimmed slip, seated in a pink chair"
+            },
+            {
+              "image": "images/madelyn-cline-s-magazine-04.png",
+              "alt": "Close portrait of Madelyn Cline in a red coat with diamond earrings and ring"
+            }
+          ],
+          "overview": "",
+          "role": "",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Publication",
+              "value": "S Magazine"
+            }
+          ],
+          "credits_note": "Photographer, styling and creative team to be added."
+        },
+        {
+          "talent": "Inde Navarrette",
+          "title": "Cosmopolitan",
+          "tag": "",
+          "images": [
+            {
+              "image": "images/inde-navarrette-cosmopolitan-01.png",
+              "alt": "Inde Navarrette on the cover of Cosmopolitan in a black knit dress"
+            },
+            {
+              "image": "images/inde-navarrette-cosmopolitan-02.png",
+              "alt": "Inde Navarrette seated cross-legged in a white lace blouse, hair flying, against pale blue"
+            },
+            {
+              "image": "images/inde-navarrette-cosmopolitan-03.png",
+              "alt": "Inde Navarrette lying on a deep blue carpet in a white corset top and striped skirt"
+            },
+            {
+              "image": "images/inde-navarrette-cosmopolitan-04.png",
+              "alt": "Inde Navarrette leaning out of a window between sheer curtains in a white shirt"
+            }
+          ],
+          "overview": "",
+          "role": "",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Inde Navarrette"
+            },
+            {
+              "label": "Publication",
+              "value": "Cosmopolitan"
+            }
+          ],
+          "credits_note": "Photographer, styling and creative team to be added."
+        }
+      ]
+    },
+    {
+      "label": "Advertising",
+      "unit_singular": "project",
+      "unit_plural": "projects",
+      "projects": [
+        {
+          "talent": "Madelyn Cline",
+          "title": "Dossier",
+          "tag": "",
+          "images": [
+            {
+              "image": "images/madelyn-cline-dossier-01.webp",
+              "alt": "Dossier campaign: Madelyn Cline holding Vanilla Dreamer in a cream ruffled blouse and satin headband"
+            },
+            {
+              "image": "images/madelyn-cline-dossier-02.jpg",
+              "alt": "Madelyn Cline in a red sheer blouse with flowing scarf, holding Vanilla Flirt"
+            },
+            {
+              "image": "images/madelyn-cline-dossier-03.jpg",
+              "alt": "Madelyn Cline in glasses, red lip and burgundy blazer, holding Vanilla Tease"
+            },
+            {
+              "image": "images/madelyn-cline-dossier-04.png",
+              "alt": "Madelyn Cline in a red and black leather jacket behind four Dossier vanilla fragrances"
+            }
+          ],
+          "overview": "",
+          "role": "",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Brand",
+              "value": "Dossier"
+            }
+          ],
+          "credits_note": "Photographer, styling and creative team to be added."
+        }
+      ]
+    },
+    {
+      "label": "Red Carpet + Press",
+      "unit_singular": "look",
+      "unit_plural": "looks",
+      "projects": [
+        {
+          "talent": "Pedro Pascal",
+          "title": "Behemoth Screening",
+          "tag": "Red Carpet · Styling Intern",
+          "images": [
+            {
+              "image": "images/pedro-pascal-behemoth-screening-01.png",
+              "alt": "Pedro Pascal in a green velvet suit and black glasses at the Behemoth screening"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Pedro Pascal"
+            },
+            {
+              "label": "Event",
+              "value": "Behemoth Screening"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Madelyn Cline",
+          "title": "LACMA Art + Film Gala",
+          "tag": "Red Carpet · Styling Intern",
+          "images": [
+            {
+              "image": "images/madelyn-cline-lacma-art-film-gala.png",
+              "alt": "Madelyn Cline in a strapless black column gown and diamond necklace at the LACMA Art + Film Gala"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Event",
+              "value": "LACMA Art + Film Gala"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Pedro Pascal",
+          "title": "Behemoth Screening",
+          "tag": "Red Carpet · Styling Intern",
+          "images": [
+            {
+              "image": "images/pedro-pascal-behemoth-screening-02.png",
+              "alt": "Pedro Pascal in a patterned knit sweater and black trousers at the Behemoth screening"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Pedro Pascal"
+            },
+            {
+              "label": "Event",
+              "value": "Behemoth Screening"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Madelyn Cline",
+          "title": "Airbnb Gala",
+          "tag": "Red Carpet · Styling Intern",
+          "images": [
+            {
+              "image": "images/madelyn-cline-airbnb-gala.webp",
+              "alt": "Madelyn Cline in a black slip gown with silver floral embellishment at the Airbnb.org gala"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Event",
+              "value": "Airbnb Gala"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Jeremy Allen White",
+          "title": "The Social Reckoning NYC Premiere",
+          "tag": "Red Carpet · Styling Intern",
+          "images": [
+            {
+              "image": "images/jeremy-allen-white-social-reckoning-nyc.webp",
+              "alt": "Jeremy Allen White in a navy pinstripe suit and snakeskin-print tie"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Jeremy Allen White"
+            },
+            {
+              "label": "Event",
+              "value": "The Social Reckoning NYC Premiere"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Jeremy Allen White",
+          "title": "The Social Reckoning UK Gala Screening",
+          "tag": "Red Carpet · Styling Intern",
+          "images": [
+            {
+              "image": "images/jeremy-allen-white-social-reckoning-uk.jpg",
+              "alt": "Jeremy Allen White in a stone-coloured jacket, black knit tie and brown corduroy trousers"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Jeremy Allen White"
+            },
+            {
+              "label": "Event",
+              "value": "The Social Reckoning UK Gala Screening"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Madelyn Cline",
+          "title": "The Today Show",
+          "tag": "Styling Intern",
+          "images": [
+            {
+              "image": "images/madelyn-cline-today-show.png",
+              "alt": "Madelyn Cline in a burgundy polka-dot mesh dress outside The Today Show"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Event",
+              "value": "The Today Show"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Madelyn Cline",
+          "title": "Outer Banks Pogues For Life: A Farewell Event",
+          "tag": "Red Carpet & Press · Styling Intern",
+          "images": [
+            {
+              "image": "images/madelyn-cline-outer-banks-farewell.webp",
+              "alt": "Madelyn Cline in a draped butter-yellow top and sheer green skirt at the Outer Banks farewell event"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Event",
+              "value": "Outer Banks Pogues For Life: A Farewell Event"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Madelyn Cline",
+          "title": "Outer Banks Podcast",
+          "tag": "Styling Intern",
+          "images": [
+            {
+              "image": "images/madelyn-cline-outer-banks-podcast.png",
+              "alt": "Madelyn Cline in an ivory slip dress, seated outdoors for the Outer Banks podcast"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Event",
+              "value": "Outer Banks Podcast"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Madelyn Cline",
+          "title": "San Pellegrino Collaboration Event",
+          "tag": "Styling Intern",
+          "images": [
+            {
+              "image": "images/madelyn-cline-sanpellegrino.png",
+              "alt": "Madelyn Cline in a black and white floral halter mini dress at the San Pellegrino event"
+            }
+          ],
+          "overview": "",
+          "role": "Styling Intern",
+          "contributions": [],
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Event",
+              "value": "San Pellegrino Collaboration Event"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        }
+      ]
+    }
+  ],
+  "biography": {
+    "label": "Biography",
+    "subtitle": "Fashion Styling · Los Angeles",
+    "portrait": "images/neveen-francis-portrait.jpg",
+    "portrait_alt": "Portrait of Neveen Francis",
+    "text": "Neveen Francis is a Los Angeles-based fashion styling professional originally from Scottsdale, Arizona. She graduated from the University of Arizona with a bachelor’s degree in Fashion Industry Science and Technology and a minor in Marketing.\n\nSince graduating, Neveen has gained hands-on experience in celebrity styling through her work with Jamie Mizrahi and her styling team. Her experience includes assisting with editorial and advertising productions, celebrity fittings, designer pulls, wardrobe preparation, and on-set styling for press and campaign shoots. Through these experiences, she has developed a strong understanding of the styling process, from sourcing and garment coordination to preparing looks for clients and productions.\n\nShe is continuing to grow her career in celebrity styling, with a focus on developing her creative perspective and approach to styling."
+  }
+}
