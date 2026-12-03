@@ -20,7 +20,6 @@
         {
           "talent": "Madelyn Cline",
           "title": "S Magazine",
-          "tag": "Styling Intern",
           "images": [
             {
               "image": "/images/madelyn-cline-s-magazine-01.png",
@@ -39,6 +38,7 @@
               "alt": "Close portrait of Madelyn Cline in a red coat with diamond earrings and ring"
             }
           ],
+          "role": "Styling Intern\n",
           "credits": [
             {
               "label": "Talent",
