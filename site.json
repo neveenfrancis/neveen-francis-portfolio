@@ -135,13 +135,35 @@
       "projects": [
         {
           "talent": "Pedro Pascal",
-          "title": "Behemoth Screening",
+          "title": "Variety: Actors on Actors",
+          "images": [
+            {
+              "image": "/images/url.jpg"
+            }
+          ],
+          "overview": "Variety: Actors on Actors",
+          "role": "Stylist Intern",
+          "credits": [
+            {
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
+            }
+          ]
+        },
+        {
+          "talent": "Pedro Pascal",
+          "title": "New York Screening of Behemoth",
           "images": [
             {
               "image": "/images/pedro-pascal-behemoth-screening-01.png",
               "alt": "Pedro Pascal in a green velvet suit and black glasses at the Behemoth screening"
             }
           ],
+          "overview": "New York Screening of Behemoth",
           "role": "Styling Intern",
           "credits": [
             {
@@ -149,11 +171,112 @@
               "value": "Pedro Pascal"
             },
             {
-              "label": "Event",
-              "value": "Behemoth Screening"
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
             }
           ],
           "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Pedro Pascal",
+          "title": "Los Angeles Screening of Behemoth",
+          "images": [
+            {
+              "image": "/images/pedro-pascal-behemoth-screening-02.png",
+              "alt": "Pedro Pascal in a patterned knit sweater and black trousers at the Behemoth screening"
+            }
+          ],
+          "overview": "Los Angeles Screening of Behemoth",
+          "role": "Styling Intern",
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Pedro Pascal"
+            },
+            {
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
+            }
+          ],
+          "credits_note": "Designers and styling team to be added."
+        },
+        {
+          "talent": "Pedro Pascal",
+          "title": "BAFTA",
+          "images": [
+            {
+              "image": "/images/img-6703.png"
+            }
+          ],
+          "overview": "British Academy of Film and Television Arts hosted screening of Behemoth ",
+          "role": "Styling Intern",
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Pedro Pascal"
+            },
+            {
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
+            }
+          ]
+        },
+        {
+          "talent": "Pedro Pascal",
+          "title": "Vanity Fair",
+          "images": [
+            {
+              "image": "/images/img-6701.png"
+            }
+          ],
+          "overview": "Vanity Fair Screening of Behemoth at LACMA",
+          "role": "Styling Intern",
+          "contributions": [
+            "not done yet"
+          ],
+          "credits": [
+            {
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
+            }
+          ]
+        },
+        {
+          "talent": "Pedro Pascal",
+          "title": "SBIFF",
+          "images": [
+            {
+              "image": "/images/png-image.png"
+            }
+          ],
+          "overview": "Screening of Behemoth at the Santa Barbra International Film Festival",
+          "role": "Stylist Intern",
+          "credits": [
+            {
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
+            }
+          ]
         },
         {
           "talent": "Madelyn Cline",
@@ -164,6 +287,7 @@
               "alt": "Madelyn Cline in a strapless black column gown and diamond necklace at the LACMA Art + Film Gala"
             }
           ],
+          "overview": "LACMA Art + Film Gala",
           "role": "Styling Intern",
           "credits": [
             {
@@ -171,30 +295,12 @@
               "value": "Madelyn Cline"
             },
             {
-              "label": "Event",
-              "value": "LACMA Art + Film Gala"
-            }
-          ],
-          "credits_note": "Designers and styling team to be added."
-        },
-        {
-          "talent": "Pedro Pascal",
-          "title": "Behemoth Screening",
-          "images": [
-            {
-              "image": "/images/pedro-pascal-behemoth-screening-02.png",
-              "alt": "Pedro Pascal in a patterned knit sweater and black trousers at the Behemoth screening"
-            }
-          ],
-          "role": "Styling Intern",
-          "credits": [
-            {
-              "label": "Talent",
-              "value": "Pedro Pascal"
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
             },
             {
-              "label": "Event",
-              "value": "Behemoth Screening"
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
             }
           ],
           "credits_note": "Designers and styling team to be added."
@@ -208,6 +314,7 @@
               "alt": "Madelyn Cline in a black slip gown with silver floral embellishment at the Airbnb.org gala"
             }
           ],
+          "overview": "Airbnb Gala",
           "role": "Styling Intern",
           "credits": [
             {
@@ -215,21 +322,47 @@
               "value": "Madelyn Cline"
             },
             {
-              "label": "Event",
-              "value": "Airbnb Gala"
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
             }
           ],
           "credits_note": "Designers and styling team to be added."
         },
         {
+          "talent": "Pedro Pascal",
+          "title": "AFI Fest",
+          "images": [
+            {
+              "image": "/images/img-5937.jpeg"
+            }
+          ],
+          "overview": "AFI Fest",
+          "role": "Stylist Intern",
+          "credits": [
+            {
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
+            }
+          ]
+        },
+        {
           "talent": "Jeremy Allen White",
-          "title": "The Social Reckoning NYC Premiere",
+          "title": "New York City Premiere of The Social Reckoning ",
           "images": [
             {
               "image": "/images/jeremy-allen-white-social-reckoning-nyc.webp",
               "alt": "Jeremy Allen White in a navy pinstripe suit and snakeskin-print tie"
             }
           ],
+          "overview": "New York City Premiere of The Social Reckoning ",
           "role": "Styling Intern",
           "credits": [
             {
@@ -237,8 +370,12 @@
               "value": "Jeremy Allen White"
             },
             {
-              "label": "Event",
-              "value": "The Social Reckoning NYC Premiere"
+              "label": "Stylist",
+              "value": "Jamie Mizrahi"
+            },
+            {
+              "label": "Stylist Assistant",
+              "value": "Alexandra Moghtadaie"
             }
           ],
           "credits_note": "Designers and styling team to be added."
