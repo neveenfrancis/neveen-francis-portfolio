@@ -723,7 +723,7 @@ function start(SITE) {
   const cats = document.getElementById("cats");
   const masthead = document.getElementById("masthead");
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
-  const sections = [...SITE.categories, SITE.biography];
+  const sections = [SITE.biography, ...SITE.categories];
   const projects = SITE.categories.flatMap(c => (c.projects || []).map((p, i) => ({ ...p, cat: c, index: i })));
   let state = "hero";
   let lockUntil = 0;
@@ -783,7 +783,7 @@ function start(SITE) {
     hero.setAttribute("aria-hidden", "true");
     hero.inert = true;
     lockUntil = Date.now() + (reduce.matches ? 0 : 1000);
-    if (!location.hash || location.hash === "#") location.hash = SITE.categories[0].id;
+    if (!location.hash || location.hash === "#") location.hash = SITE.biography.id;
     if (!animate) requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("no-anim")));
   }
   function returnToCover() {
