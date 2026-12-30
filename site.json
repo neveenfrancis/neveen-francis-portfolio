@@ -13,122 +13,6 @@
   "captions": "hover",
   "categories": [
     {
-      "label": "Editorial",
-      "unit_singular": "project",
-      "unit_plural": "projects",
-      "projects": [
-        {
-          "talent": "Madelyn Cline",
-          "title": "S Magazine",
-          "images": [
-            {
-              "image": "/images/madelyn-cline-s-magazine-01.png",
-              "alt": "Madelyn Cline on the cover of S Magazine, The Traditions Issue, in a leopard coat"
-            },
-            {
-              "image": "/images/madelyn-cline-s-magazine-02.png",
-              "alt": "Madelyn Cline seated in a sling chair wearing an oversized black shirt and skirt"
-            },
-            {
-              "image": "/images/madelyn-cline-s-magazine-03.png",
-              "alt": "Madelyn Cline in a red tweed coat over a lace-trimmed slip, seated in a pink chair"
-            },
-            {
-              "image": "/images/madelyn-cline-s-magazine-04.png",
-              "alt": "Close portrait of Madelyn Cline in a red coat with diamond earrings and ring"
-            }
-          ],
-          "role": "Styling Intern\n",
-          "credits": [
-            {
-              "label": "Talent",
-              "value": "Madelyn Cline"
-            },
-            {
-              "label": "Publication",
-              "value": "S Magazine"
-            }
-          ],
-          "credits_note": "Photographer, styling and creative team to be added."
-        },
-        {
-          "talent": "Inde Navarrette",
-          "title": "Cosmopolitan",
-          "images": [
-            {
-              "image": "/images/inde-navarrette-cosmopolitan-01.png",
-              "alt": "Inde Navarrette on the cover of Cosmopolitan in a black knit dress"
-            },
-            {
-              "image": "/images/inde-navarrette-cosmopolitan-02.png",
-              "alt": "Inde Navarrette seated cross-legged in a white lace blouse, hair flying, against pale blue"
-            },
-            {
-              "image": "/images/inde-navarrette-cosmopolitan-03.png",
-              "alt": "Inde Navarrette lying on a deep blue carpet in a white corset top and striped skirt"
-            },
-            {
-              "image": "/images/inde-navarrette-cosmopolitan-04.png",
-              "alt": "Inde Navarrette leaning out of a window between sheer curtains in a white shirt"
-            }
-          ],
-          "role": "Styling Intern",
-          "credits": [
-            {
-              "label": "Talent",
-              "value": "Inde Navarrette"
-            },
-            {
-              "label": "Publication",
-              "value": "Cosmopolitan"
-            }
-          ],
-          "credits_note": "Photographer, styling and creative team to be added."
-        }
-      ]
-    },
-    {
-      "label": "Advertising",
-      "unit_singular": "project",
-      "unit_plural": "projects",
-      "projects": [
-        {
-          "talent": "Madelyn Cline",
-          "title": "Dossier",
-          "images": [
-            {
-              "image": "/images/madelyn-cline-dossier-01.webp",
-              "alt": "Dossier campaign: Madelyn Cline holding Vanilla Dreamer in a cream ruffled blouse and satin headband"
-            },
-            {
-              "image": "/images/madelyn-cline-dossier-02.jpg",
-              "alt": "Madelyn Cline in a red sheer blouse with flowing scarf, holding Vanilla Flirt"
-            },
-            {
-              "image": "/images/madelyn-cline-dossier-03.jpg",
-              "alt": "Madelyn Cline in glasses, red lip and burgundy blazer, holding Vanilla Tease"
-            },
-            {
-              "image": "/images/madelyn-cline-dossier-04.png",
-              "alt": "Madelyn Cline in a red and black leather jacket behind four Dossier vanilla fragrances"
-            }
-          ],
-          "role": "Styling Intern",
-          "credits": [
-            {
-              "label": "Talent",
-              "value": "Madelyn Cline"
-            },
-            {
-              "label": "Brand",
-              "value": "Dossier"
-            }
-          ],
-          "credits_note": "Photographer, styling and creative team to be added."
-        }
-      ]
-    },
-    {
       "label": "Red Carpet + Press",
       "unit_singular": "look",
       "unit_plural": "looks",
@@ -489,6 +373,122 @@
             }
           ],
           "credits_note": "Designers and styling team to be added."
+        }
+      ]
+    },
+    {
+      "label": "Editorial",
+      "unit_singular": "project",
+      "unit_plural": "projects",
+      "projects": [
+        {
+          "talent": "Madelyn Cline",
+          "title": "S Magazine",
+          "images": [
+            {
+              "image": "/images/madelyn-cline-s-magazine-01.png",
+              "alt": "Madelyn Cline on the cover of S Magazine, The Traditions Issue, in a leopard coat"
+            },
+            {
+              "image": "/images/madelyn-cline-s-magazine-02.png",
+              "alt": "Madelyn Cline seated in a sling chair wearing an oversized black shirt and skirt"
+            },
+            {
+              "image": "/images/madelyn-cline-s-magazine-03.png",
+              "alt": "Madelyn Cline in a red tweed coat over a lace-trimmed slip, seated in a pink chair"
+            },
+            {
+              "image": "/images/madelyn-cline-s-magazine-04.png",
+              "alt": "Close portrait of Madelyn Cline in a red coat with diamond earrings and ring"
+            }
+          ],
+          "role": "Styling Intern\n",
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Publication",
+              "value": "S Magazine"
+            }
+          ],
+          "credits_note": "Photographer, styling and creative team to be added."
+        },
+        {
+          "talent": "Inde Navarrette",
+          "title": "Cosmopolitan",
+          "images": [
+            {
+              "image": "/images/inde-navarrette-cosmopolitan-01.png",
+              "alt": "Inde Navarrette on the cover of Cosmopolitan in a black knit dress"
+            },
+            {
+              "image": "/images/inde-navarrette-cosmopolitan-02.png",
+              "alt": "Inde Navarrette seated cross-legged in a white lace blouse, hair flying, against pale blue"
+            },
+            {
+              "image": "/images/inde-navarrette-cosmopolitan-03.png",
+              "alt": "Inde Navarrette lying on a deep blue carpet in a white corset top and striped skirt"
+            },
+            {
+              "image": "/images/inde-navarrette-cosmopolitan-04.png",
+              "alt": "Inde Navarrette leaning out of a window between sheer curtains in a white shirt"
+            }
+          ],
+          "role": "Styling Intern",
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Inde Navarrette"
+            },
+            {
+              "label": "Publication",
+              "value": "Cosmopolitan"
+            }
+          ],
+          "credits_note": "Photographer, styling and creative team to be added."
+        }
+      ]
+    },
+    {
+      "label": "Advertising",
+      "unit_singular": "project",
+      "unit_plural": "projects",
+      "projects": [
+        {
+          "talent": "Madelyn Cline",
+          "title": "Dossier",
+          "images": [
+            {
+              "image": "/images/madelyn-cline-dossier-01.webp",
+              "alt": "Dossier campaign: Madelyn Cline holding Vanilla Dreamer in a cream ruffled blouse and satin headband"
+            },
+            {
+              "image": "/images/madelyn-cline-dossier-02.jpg",
+              "alt": "Madelyn Cline in a red sheer blouse with flowing scarf, holding Vanilla Flirt"
+            },
+            {
+              "image": "/images/madelyn-cline-dossier-03.jpg",
+              "alt": "Madelyn Cline in glasses, red lip and burgundy blazer, holding Vanilla Tease"
+            },
+            {
+              "image": "/images/madelyn-cline-dossier-04.png",
+              "alt": "Madelyn Cline in a red and black leather jacket behind four Dossier vanilla fragrances"
+            }
+          ],
+          "role": "Styling Intern",
+          "credits": [
+            {
+              "label": "Talent",
+              "value": "Madelyn Cline"
+            },
+            {
+              "label": "Brand",
+              "value": "Dossier"
+            }
+          ],
+          "credits_note": "Photographer, styling and creative team to be added."
         }
       ]
     }
